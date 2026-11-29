@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento Industrial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Monitoramento de Motores Industriais</h1>
+        <p>Versão 1.0.0</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre o sistema</h2>
+            <p>O sistema foi desenvolvido em Python para
+            monitorar motores industriais, identificar
+            irregularidades e auxiliar na manutenção
+            preventiva dos equipamentos.</p>
+        </section>
+
+        <section>
+            <h2>Funcionamento técnico</h2>
+            <p>O programa compara as leituras dos motores
+            com os limites operacionais estabelecidos,
+            identificando possíveis problemas.</p>
+        </section>
+
+        <section>
+            <h2>Parâmetros monitorados</h2>
+
+            <table>
+                <tr>
+                    <th>Parâmetro</th>
+                    <th>Limite operacional</th>
+                </tr>
+                <tr>
+                    <td>Temperatura</td>
+                    <td>80 °C</td>
+                </tr>
+                <tr>
+                    <td>Corrente</td>
+                    <td>18,5 A</td>
+                </tr>
+                <tr>
+                    <td>Vibração</td>
+                    <td>4,5</td>
+                </tr>
+                <tr>
+                    <td>Rotação</td>
+                    <td>1400 a 1800 RPM</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Manutenção preventiva</h2>
+            <p>O sistema auxilia na identificação de
+            equipamentos que necessitam de manutenção,
+            contribuindo para a segurança e eficiência
+            industrial.</p>
+        </section>
+
+        <section>
+            <h2>Código-fonte Python</h2>
+            <pre><code id="codigo">Carregando...</code></pre>
+        </section>
+
+        <section>
+            <h2>Repositório</h2>
+            <a href="LINK_DO_REPOSITORIO" target="_blank">
+                Acessar projeto no GitHub
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de Monitoramento Industrial - 2026</p>
+    </footer>
+
+    <script>
+        fetch("monitor_industrial.py")
+            .then(resposta => {
+                if (!resposta.ok) {
+                    throw new Error("Arquivo não encontrado");
+                }
+                return resposta.text();
+            })
+            .then(codigo => {
+                document.getElementById("codigo").textContent = codigo;
+            })
+            .catch(() => {
+                document.getElementById("codigo").textContent =
+                    "Erro ao carregar o código Python.";
+            });
+    </script>
+
+</body>
+</html>
